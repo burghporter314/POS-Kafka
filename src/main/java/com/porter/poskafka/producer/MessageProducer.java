@@ -1,4 +1,4 @@
-package com.porter.hisingestion.producer;
+package com.porter.poskafka.producer;
 
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Service;

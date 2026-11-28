@@ -1,4 +1,4 @@
-package com.porter.hisingestion;
+package com.porter.poskafka;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

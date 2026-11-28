@@ -1,6 +1,6 @@
-package com.porter.hisingestion.runner;
+package com.porter.poskafka.runner;
 
-import com.porter.hisingestion.producer.MessageProducer;
+import com.porter.poskafka.producer.MessageProducer;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 

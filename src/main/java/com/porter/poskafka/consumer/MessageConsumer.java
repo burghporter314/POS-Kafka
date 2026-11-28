@@ -1,4 +1,4 @@
-package com.porter.hisingestion.consumer;
+package com.porter.poskafka.consumer;
 
 import org.apache.kafka.clients.consumer.ConsumerRecord;
 import org.springframework.kafka.annotation.KafkaListener;
